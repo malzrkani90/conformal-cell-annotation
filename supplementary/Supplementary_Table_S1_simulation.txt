@@ -1,0 +1,30 @@
+target FDR q = 0.05; 500 simulated deployments; 1 labelled target donors; 3 unseen test donors
+
+procedure                                    FDR (mean +/- 2SE)  throughput  worst-class FDP
+MSP >= 0.90                                    0.063 +/- 0.002         0.355            0.188
+conformal, SOURCE calibration                  0.114 +/- 0.003         0.868            0.341
+conformal, target cell-level                   0.047 +/- 0.004         0.346            0.143
+conformal, target donor-weighted               0.047 +/- 0.004         0.346            0.143
+conformal, target per-class BH                 0.063 +/- 0.004         0.331            0.095
+conformal, target per-class p, global BH       0.012 +/- 0.002         0.097            0.030
+
+target FDR q = 0.05; 500 simulated deployments; 3 labelled target donors; 3 unseen test donors
+
+procedure                                    FDR (mean +/- 2SE)  throughput  worst-class FDP
+MSP >= 0.90                                    0.062 +/- 0.002         0.357            0.184
+conformal, SOURCE calibration                  0.112 +/- 0.003         0.869            0.333
+conformal, target cell-level                   0.043 +/- 0.003         0.279            0.142
+conformal, target donor-weighted               0.045 +/- 0.003         0.295            0.148
+conformal, target per-class BH                 0.061 +/- 0.003         0.354            0.107
+conformal, target per-class p, global BH       0.034 +/- 0.002         0.281            0.134
+
+target FDR q = 0.05; 500 simulated deployments; 8 labelled target donors; 3 unseen test donors
+
+procedure                                    FDR (mean +/- 2SE)  throughput  worst-class FDP
+MSP >= 0.90                                    0.064 +/- 0.002         0.353            0.186
+conformal, SOURCE calibration                  0.113 +/- 0.003         0.865            0.335
+conformal, target cell-level                   0.043 +/- 0.003         0.192            0.173
+conformal, target donor-weighted               0.044 +/- 0.003         0.206            0.175
+conformal, target per-class BH                 0.059 +/- 0.002         0.325            0.121
+conformal, target per-class p, global BH       0.047 +/- 0.002         0.353            0.216
+

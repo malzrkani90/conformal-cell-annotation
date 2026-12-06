@@ -1,0 +1,61 @@
+dataset,rep,k,MSP fixed threshold,MSP threshold tuned on target donors,"conformal, target cell-level","conformal, target clustered","conformal, target class-specific"
+covid,Geneformer (fine-tuned),3,0.2121,0.2065,0.2059,0.162,0.14
+covid,Geneformer (fine-tuned),10,0.2118,0.2087,0.2094,0.1429,0.1427
+covid,PCA-50,3,0.4226,0.4182,0.4132,0.3744,0.2998
+covid,PCA-50,10,0.4218,0.4208,0.4215,0.3901,0.3666
+covid,TF-Exemplar,3,,0.222,0.2262,0.2296,0.1847
+covid,TF-Exemplar,10,,0.2252,0.2317,0.2124,0.1934
+covid,TF-Sapiens,3,,0.2543,0.2559,0.2631,0.2149
+covid,TF-Sapiens,10,,0.2628,0.264,0.2671,0.2437
+covid,scVI,3,0.39,0.3842,0.3857,0.3513,0.2859
+covid,scVI,10,0.3906,0.3882,0.3886,0.3604,0.3404
+hlca,Geneformer (fine-tuned),3,0.1066,0.1042,0.0987,0.0932,
+hlca,Geneformer (fine-tuned),10,0.1063,0.105,0.1049,0.068,0.0568
+hlca,PCA-50,3,0.1293,0.1294,0.1278,0.1224,0.0513
+hlca,PCA-50,10,0.1292,0.1302,0.1311,0.0916,0.0674
+hlca,TF-Exemplar,3,,,0.0909,0.0936,
+hlca,TF-Exemplar,10,,0.079,0.0837,0.0713,0.0682
+hlca,TF-Sapiens,3,,0.0993,0.1007,0.0995,
+hlca,TF-Sapiens,10,,0.0992,0.1007,0.0921,0.0578
+hlca,scVI,3,0.1936,0.184,0.182,0.1698,
+hlca,scVI,10,0.1931,0.1864,0.1867,0.1421,0.0945
+kidney,Geneformer (fine-tuned),3,0.5378,0.5227,0.528,0.4825,0.4117
+kidney,Geneformer (fine-tuned),10,0.5362,0.5321,0.5342,0.5296,0.531
+kidney,PCA-50,3,0.7793,0.7671,0.7699,0.7189,0.6278
+kidney,PCA-50,10,0.7781,0.7749,0.7764,0.7597,0.7579
+kidney,TF-Exemplar,3,0.7827,0.7511,0.7503,0.7207,0.6888
+kidney,TF-Exemplar,10,0.7839,0.7744,0.7747,0.7726,0.7837
+kidney,TF-Sapiens,3,0.8276,0.8073,0.8079,0.7664,0.7
+kidney,TF-Sapiens,10,0.8291,0.8245,0.8247,0.8187,0.8141
+kidney,scVI,3,0.6309,0.6241,0.6289,0.5907,0.5285
+kidney,scVI,10,0.6308,0.6315,0.6338,0.6215,0.627
+lupus,Geneformer (fine-tuned),3,0.9152,0.8988,0.9018,0.8751,0.8527
+lupus,Geneformer (fine-tuned),10,0.9152,0.9125,0.9133,0.8896,0.8863
+lupus,PCA-50,3,,,,,
+lupus,PCA-50,10,,,,,
+lupus,TF-Exemplar,3,,,,,
+lupus,TF-Exemplar,10,,,,,
+lupus,TF-Sapiens,3,,,,,
+lupus,TF-Sapiens,10,,,,,
+lupus,scVI,3,0.9268,0.9221,0.9227,0.9221,0.8823
+lupus,scVI,10,0.9265,0.9248,0.9249,0.9275,0.9186
+ra,Geneformer (fine-tuned),3,0.0574,0.062,0.0746,0.0538,0.0649
+ra,Geneformer (fine-tuned),10,0.0598,0.0679,0.0781,0.0333,0.0479
+ra,PCA-50,3,0.0956,0.0885,0.0914,0.0635,0.0699
+ra,PCA-50,10,0.0926,0.0862,0.0933,0.0472,0.0487
+ra,TF-Exemplar,3,,0.1681,0.177,0.1434,0.1459
+ra,TF-Exemplar,10,,0.1471,0.1624,0.159,0.1733
+ra,TF-Sapiens,3,,0.1374,0.1384,0.1317,0.131
+ra,TF-Sapiens,10,,0.119,0.1219,0.1192,0.1352
+ra,scVI,3,0.1661,0.1651,0.1666,0.1137,0.1228
+ra,scVI,10,0.1701,0.1691,0.1708,0.1381,0.1419
+sead,Geneformer (fine-tuned),3,,0.9853,0.985,0.982,
+sead,Geneformer (fine-tuned),10,,0.9869,0.9868,0.9851,0.9738
+sead,PCA-50,3,,,,,
+sead,PCA-50,10,,,,,
+sead,TF-Exemplar,3,,,,,
+sead,TF-Exemplar,10,,,,,
+sead,TF-Sapiens,3,,,,,
+sead,TF-Sapiens,10,,,,,
+sead,scVI,3,,,,,
+sead,scVI,10,,,,,

@@ -1,0 +1,401 @@
+dataset,rep,k,method,n,FDR,sd,p_over,thr,any_acc,se,lo95,hi95,ub95,verdict
+covid,Geneformer (fine-tuned),1,MSP >= 0.90,500,0.0936,0.0006,1.0,0.3399,1.0,0.0,0.0935,0.0936,0.0936,exceeds
+covid,Geneformer (fine-tuned),1,"conformal, reference calibration",500,0.0701,0.0005,1.0,0.2799,1.0,0.0,0.07,0.0701,0.0701,exceeds
+covid,Geneformer (fine-tuned),1,"conformal, target adaptive",500,0.036,0.0421,0.356,0.1321,0.498,0.0019,0.0324,0.0397,0.0391,within q
+covid,Geneformer (fine-tuned),1,"conformal, target cell-level",500,0.0545,0.031,0.506,0.2158,0.928,0.0014,0.0518,0.0572,0.0568,exceeds
+covid,Geneformer (fine-tuned),1,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+covid,Geneformer (fine-tuned),1,"conformal, target clustered",500,0.036,0.0421,0.356,0.1321,0.498,0.0019,0.0324,0.0397,0.0391,within q
+covid,Geneformer (fine-tuned),3,MSP >= 0.90,500,0.0936,0.0011,1.0,0.3397,1.0,0.0,0.0935,0.0937,0.0937,exceeds
+covid,Geneformer (fine-tuned),3,"conformal, reference calibration",500,0.0701,0.0009,1.0,0.2797,1.0,0.0,0.0701,0.0702,0.0702,exceeds
+covid,Geneformer (fine-tuned),3,"conformal, target adaptive",500,0.0249,0.0314,0.238,0.0869,0.468,0.0014,0.0222,0.0277,0.0272,within q
+covid,Geneformer (fine-tuned),3,"conformal, target cell-level",500,0.0495,0.023,0.504,0.2039,0.968,0.001,0.0475,0.0515,0.0512,near q
+covid,Geneformer (fine-tuned),3,"conformal, target class-specific",500,0.0022,0.0105,0.016,0.0066,0.048,0.0005,0.0013,0.0031,0.003,within q
+covid,Geneformer (fine-tuned),3,"conformal, target clustered",500,0.0249,0.0314,0.238,0.0869,0.468,0.0014,0.0222,0.0277,0.0272,within q
+covid,Geneformer (fine-tuned),3,"diagnostic: random-cell calibration, cell-level",500,0.0486,0.0164,0.484,0.2042,1.0,0.0007,0.0471,0.05,0.0498,within q
+covid,Geneformer (fine-tuned),3,"diagnostic: random-cell calibration, clustered",500,0.0175,0.0252,0.148,0.061,0.37,0.0011,0.0153,0.0197,0.0194,within q
+covid,Geneformer (fine-tuned),10,MSP >= 0.90,500,0.0937,0.002,1.0,0.3397,1.0,0.0001,0.0935,0.0938,0.0938,exceeds
+covid,Geneformer (fine-tuned),10,"conformal, reference calibration",500,0.0702,0.0018,1.0,0.2797,1.0,0.0001,0.07,0.0704,0.0703,exceeds
+covid,Geneformer (fine-tuned),10,"conformal, target adaptive",500,0.0363,0.0249,0.338,0.1036,0.814,0.0011,0.0341,0.0385,0.0381,within q
+covid,Geneformer (fine-tuned),10,"conformal, target cell-level",500,0.05,0.0148,0.492,0.2099,1.0,0.0007,0.0487,0.0513,0.0511,near q
+covid,Geneformer (fine-tuned),10,"conformal, target class-specific",500,0.019,0.0229,0.146,0.0522,0.538,0.001,0.017,0.021,0.0207,within q
+covid,Geneformer (fine-tuned),10,"conformal, target clustered",500,0.0363,0.0249,0.338,0.1036,0.814,0.0011,0.0341,0.0385,0.0381,within q
+covid,PCA-50,1,MSP >= 0.90,500,0.0468,0.0003,0.0,0.4079,1.0,0.0,0.0468,0.0468,0.0468,within q
+covid,PCA-50,1,"conformal, reference calibration",500,0.0943,0.0004,1.0,0.5852,1.0,0.0,0.0942,0.0943,0.0943,exceeds
+covid,PCA-50,1,"conformal, target adaptive",500,0.0468,0.0323,0.442,0.3597,0.87,0.0014,0.0439,0.0496,0.0491,within q
+covid,PCA-50,1,"conformal, target cell-level",500,0.0532,0.0266,0.534,0.4204,1.0,0.0012,0.0508,0.0555,0.0551,exceeds
+covid,PCA-50,1,"conformal, target class-specific",500,0.0009,0.006,0.0,0.0045,0.024,0.0003,0.0004,0.0015,0.0014,no acceptance
+covid,PCA-50,1,"conformal, target clustered",500,0.0468,0.0323,0.442,0.3597,0.87,0.0014,0.0439,0.0496,0.0491,within q
+covid,PCA-50,3,MSP >= 0.90,500,0.0468,0.0005,0.0,0.4079,1.0,0.0,0.0467,0.0468,0.0468,within q
+covid,PCA-50,3,"conformal, reference calibration",500,0.0943,0.0007,1.0,0.5855,1.0,0.0,0.0942,0.0943,0.0943,exceeds
+covid,PCA-50,3,"conformal, target adaptive",500,0.0449,0.0223,0.42,0.3505,0.972,0.001,0.043,0.0469,0.0466,within q
+covid,PCA-50,3,"conformal, target cell-level",500,0.0489,0.0189,0.514,0.411,1.0,0.0008,0.0472,0.0506,0.0503,near q
+covid,PCA-50,3,"conformal, target class-specific",500,0.018,0.0194,0.062,0.1276,0.558,0.0009,0.0163,0.0197,0.0194,within q
+covid,PCA-50,3,"conformal, target clustered",500,0.0449,0.0223,0.42,0.3505,0.972,0.001,0.043,0.0469,0.0466,within q
+covid,PCA-50,3,"diagnostic: random-cell calibration, cell-level",500,0.0489,0.0109,0.468,0.4171,1.0,0.0005,0.048,0.0499,0.0497,within q
+covid,PCA-50,3,"diagnostic: random-cell calibration, clustered",500,0.0396,0.0172,0.292,0.3338,0.96,0.0008,0.0381,0.0411,0.0408,within q
+covid,PCA-50,10,MSP >= 0.90,500,0.0468,0.001,0.0,0.408,1.0,0.0,0.0467,0.0469,0.0469,within q
+covid,PCA-50,10,"conformal, reference calibration",500,0.0943,0.0014,1.0,0.5858,1.0,0.0001,0.0941,0.0944,0.0944,exceeds
+covid,PCA-50,10,"conformal, target adaptive",500,0.0494,0.0113,0.484,0.3906,1.0,0.0005,0.0484,0.0503,0.0502,near q
+covid,PCA-50,10,"conformal, target cell-level",500,0.0496,0.0112,0.53,0.4206,1.0,0.0005,0.0486,0.0506,0.0504,near q
+covid,PCA-50,10,"conformal, target class-specific",500,0.0441,0.0114,0.314,0.3337,1.0,0.0005,0.0431,0.0451,0.0449,within q
+covid,PCA-50,10,"conformal, target clustered",500,0.0494,0.0113,0.484,0.3906,1.0,0.0005,0.0484,0.0503,0.0502,near q
+covid,TF-Exemplar,1,MSP >= 0.90,500,0.1537,0.0014,1.0,0.654,1.0,0.0001,0.1535,0.1538,0.1538,exceeds
+covid,TF-Exemplar,1,"conformal, reference calibration",500,0.0951,0.0012,1.0,0.4393,1.0,0.0001,0.095,0.0952,0.0952,exceeds
+covid,TF-Exemplar,1,"conformal, target adaptive",500,0.0714,0.0545,0.62,0.3148,0.764,0.0024,0.0666,0.0761,0.0754,exceeds
+covid,TF-Exemplar,1,"conformal, target cell-level",500,0.0789,0.0494,0.704,0.3558,0.85,0.0022,0.0746,0.0832,0.0825,exceeds
+covid,TF-Exemplar,1,"conformal, target class-specific",500,0.0003,0.0038,0.0,0.0009,0.006,0.0002,-0.0,0.0006,0.0006,no acceptance
+covid,TF-Exemplar,1,"conformal, target clustered",500,0.0714,0.0545,0.62,0.3148,0.764,0.0024,0.0666,0.0761,0.0754,exceeds
+covid,TF-Exemplar,3,MSP >= 0.90,500,0.1536,0.0023,1.0,0.6543,1.0,0.0001,0.1533,0.1538,0.1537,exceeds
+covid,TF-Exemplar,3,"conformal, reference calibration",500,0.0951,0.002,1.0,0.4395,1.0,0.0001,0.0949,0.0952,0.0952,exceeds
+covid,TF-Exemplar,3,"conformal, target adaptive",500,0.0546,0.043,0.562,0.2497,0.726,0.0019,0.0508,0.0583,0.0577,exceeds
+covid,TF-Exemplar,3,"conformal, target cell-level",500,0.0651,0.0355,0.716,0.2989,0.888,0.0016,0.062,0.0682,0.0677,exceeds
+covid,TF-Exemplar,3,"conformal, target class-specific",500,0.0176,0.03,0.164,0.0727,0.322,0.0013,0.0149,0.0202,0.0198,within q
+covid,TF-Exemplar,3,"conformal, target clustered",500,0.0546,0.043,0.562,0.2497,0.726,0.0019,0.0508,0.0583,0.0577,exceeds
+covid,TF-Exemplar,3,"diagnostic: random-cell calibration, cell-level",500,0.0484,0.0155,0.486,0.233,0.968,0.0007,0.047,0.0497,0.0495,within q
+covid,TF-Exemplar,3,"diagnostic: random-cell calibration, clustered",500,0.0208,0.0233,0.142,0.1207,0.504,0.001,0.0187,0.0228,0.0225,within q
+covid,TF-Exemplar,10,MSP >= 0.90,500,0.1533,0.0046,1.0,0.654,1.0,0.0002,0.1529,0.1537,0.1536,exceeds
+covid,TF-Exemplar,10,"conformal, reference calibration",500,0.0947,0.0042,1.0,0.439,1.0,0.0002,0.0943,0.0951,0.095,exceeds
+covid,TF-Exemplar,10,"conformal, target adaptive",500,0.0549,0.0314,0.606,0.2414,0.854,0.0014,0.0522,0.0577,0.0573,exceeds
+covid,TF-Exemplar,10,"conformal, target cell-level",500,0.0538,0.0278,0.576,0.2461,0.932,0.0012,0.0513,0.0562,0.0558,exceeds
+covid,TF-Exemplar,10,"conformal, target class-specific",500,0.0467,0.0315,0.478,0.1849,0.808,0.0014,0.044,0.0495,0.0491,within q
+covid,TF-Exemplar,10,"conformal, target clustered",500,0.0549,0.0314,0.606,0.2414,0.854,0.0014,0.0522,0.0577,0.0573,exceeds
+covid,TF-Sapiens,1,MSP >= 0.90,500,0.1594,0.0011,1.0,0.6936,1.0,0.0001,0.1593,0.1595,0.1595,exceeds
+covid,TF-Sapiens,1,"conformal, reference calibration",500,0.0782,0.0008,1.0,0.4071,1.0,0.0,0.0782,0.0783,0.0783,exceeds
+covid,TF-Sapiens,1,"conformal, target adaptive",500,0.0593,0.0518,0.516,0.2869,0.728,0.0023,0.0548,0.0639,0.0632,exceeds
+covid,TF-Sapiens,1,"conformal, target cell-level",500,0.068,0.0444,0.624,0.3335,0.898,0.002,0.0641,0.0719,0.0712,exceeds
+covid,TF-Sapiens,1,"conformal, target class-specific",500,0.0011,0.0067,0.0,0.0045,0.028,0.0003,0.0005,0.0017,0.0016,no acceptance
+covid,TF-Sapiens,1,"conformal, target clustered",500,0.0593,0.0518,0.516,0.2869,0.728,0.0023,0.0548,0.0639,0.0632,exceeds
+covid,TF-Sapiens,3,MSP >= 0.90,500,0.1595,0.002,1.0,0.6935,1.0,0.0001,0.1594,0.1597,0.1597,exceeds
+covid,TF-Sapiens,3,"conformal, reference calibration",500,0.0782,0.0014,1.0,0.4066,1.0,0.0001,0.0781,0.0783,0.0783,exceeds
+covid,TF-Sapiens,3,"conformal, target adaptive",500,0.047,0.0339,0.448,0.2574,0.82,0.0015,0.044,0.05,0.0495,within q
+covid,TF-Sapiens,3,"conformal, target cell-level",500,0.0574,0.0292,0.574,0.2936,0.976,0.0013,0.0548,0.0599,0.0595,exceeds
+covid,TF-Sapiens,3,"conformal, target class-specific",500,0.017,0.0251,0.13,0.0856,0.376,0.0011,0.0148,0.0192,0.0188,within q
+covid,TF-Sapiens,3,"conformal, target clustered",500,0.047,0.0339,0.448,0.2574,0.82,0.0015,0.044,0.05,0.0495,within q
+covid,TF-Sapiens,3,"diagnostic: random-cell calibration, cell-level",500,0.0492,0.0144,0.512,0.261,0.992,0.0006,0.0479,0.0504,0.0502,near q
+covid,TF-Sapiens,3,"diagnostic: random-cell calibration, clustered",500,0.0256,0.0227,0.172,0.1601,0.634,0.001,0.0236,0.0276,0.0273,within q
+covid,TF-Sapiens,10,MSP >= 0.90,500,0.1595,0.0036,1.0,0.6936,1.0,0.0002,0.1592,0.1598,0.1597,exceeds
+covid,TF-Sapiens,10,"conformal, reference calibration",500,0.0784,0.0026,1.0,0.4075,1.0,0.0001,0.0782,0.0787,0.0786,exceeds
+covid,TF-Sapiens,10,"conformal, target adaptive",500,0.0492,0.0205,0.534,0.2674,0.946,0.0009,0.0474,0.051,0.0507,near q
+covid,TF-Sapiens,10,"conformal, target cell-level",500,0.0525,0.019,0.592,0.2763,1.0,0.0009,0.0508,0.0541,0.0539,exceeds
+covid,TF-Sapiens,10,"conformal, target class-specific",500,0.0429,0.0218,0.43,0.2058,0.866,0.001,0.041,0.0448,0.0445,within q
+covid,TF-Sapiens,10,"conformal, target clustered",500,0.0492,0.0205,0.534,0.2674,0.946,0.0009,0.0474,0.051,0.0507,near q
+covid,scVI,1,MSP >= 0.90,500,0.0338,0.0003,0.0,0.3291,1.0,0.0,0.0338,0.0339,0.0339,within q
+covid,scVI,1,"conformal, reference calibration",500,0.068,0.0004,1.0,0.4478,1.0,0.0,0.068,0.068,0.068,exceeds
+covid,scVI,1,"conformal, target adaptive",500,0.0444,0.0305,0.422,0.3309,0.906,0.0014,0.0417,0.0471,0.0466,within q
+covid,scVI,1,"conformal, target cell-level",500,0.0508,0.0227,0.554,0.3829,1.0,0.001,0.0488,0.0528,0.0525,near q
+covid,scVI,1,"conformal, target class-specific",500,0.0003,0.0028,0.0,0.003,0.012,0.0001,0.0001,0.0006,0.0005,no acceptance
+covid,scVI,1,"conformal, target clustered",500,0.0444,0.0305,0.422,0.3309,0.906,0.0014,0.0417,0.0471,0.0466,within q
+covid,scVI,3,MSP >= 0.90,500,0.0338,0.0005,0.0,0.3292,1.0,0.0,0.0338,0.0339,0.0339,within q
+covid,scVI,3,"conformal, reference calibration",500,0.068,0.0006,1.0,0.448,1.0,0.0,0.068,0.0681,0.068,exceeds
+covid,scVI,3,"conformal, target adaptive",500,0.0428,0.0195,0.36,0.3248,0.966,0.0009,0.0411,0.0445,0.0442,within q
+covid,scVI,3,"conformal, target cell-level",500,0.05,0.0158,0.5,0.3858,1.0,0.0007,0.0486,0.0514,0.0512,near q
+covid,scVI,3,"conformal, target class-specific",500,0.0181,0.0196,0.064,0.1394,0.58,0.0009,0.0164,0.0198,0.0195,within q
+covid,scVI,3,"conformal, target clustered",500,0.0428,0.0195,0.36,0.3248,0.966,0.0009,0.0411,0.0445,0.0442,within q
+covid,scVI,3,"diagnostic: random-cell calibration, cell-level",500,0.0492,0.012,0.452,0.3847,1.0,0.0005,0.0481,0.0502,0.0501,near q
+covid,scVI,3,"diagnostic: random-cell calibration, clustered",500,0.0383,0.0167,0.258,0.3091,0.974,0.0007,0.0369,0.0398,0.0396,within q
+covid,scVI,10,MSP >= 0.90,500,0.0339,0.0009,0.0,0.329,1.0,0.0,0.0338,0.034,0.0339,within q
+covid,scVI,10,"conformal, reference calibration",500,0.0682,0.0012,1.0,0.4479,1.0,0.0001,0.0681,0.0683,0.0683,exceeds
+covid,scVI,10,"conformal, target adaptive",500,0.0484,0.0115,0.446,0.3525,1.0,0.0005,0.0474,0.0495,0.0493,within q
+covid,scVI,10,"conformal, target cell-level",500,0.05,0.0096,0.546,0.3884,1.0,0.0004,0.0492,0.0508,0.0507,near q
+covid,scVI,10,"conformal, target class-specific",500,0.0444,0.0111,0.284,0.3189,1.0,0.0005,0.0435,0.0454,0.0453,within q
+covid,scVI,10,"conformal, target clustered",500,0.0484,0.0115,0.446,0.3525,1.0,0.0005,0.0474,0.0495,0.0493,within q
+hlca,Geneformer (fine-tuned),1,MSP >= 0.90,500,0.1543,0.0006,1.0,0.2801,1.0,0.0,0.1543,0.1544,0.1544,exceeds
+hlca,Geneformer (fine-tuned),1,"conformal, reference calibration",500,0.0861,0.0005,1.0,0.164,1.0,0.0,0.086,0.0861,0.0861,exceeds
+hlca,Geneformer (fine-tuned),1,"conformal, target adaptive",500,0.024,0.0623,0.132,0.0453,0.132,0.0028,0.0185,0.0294,0.0286,within q
+hlca,Geneformer (fine-tuned),1,"conformal, target cell-level",500,0.0407,0.0695,0.268,0.0762,0.268,0.0031,0.0346,0.0468,0.0458,within q
+hlca,Geneformer (fine-tuned),1,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,Geneformer (fine-tuned),1,"conformal, target clustered",500,0.024,0.0623,0.132,0.0453,0.132,0.0028,0.0185,0.0294,0.0286,within q
+hlca,Geneformer (fine-tuned),3,MSP >= 0.90,500,0.1543,0.001,1.0,0.2802,1.0,0.0,0.1542,0.1544,0.1544,exceeds
+hlca,Geneformer (fine-tuned),3,"conformal, reference calibration",500,0.086,0.0009,1.0,0.164,1.0,0.0,0.0859,0.086,0.086,exceeds
+hlca,Geneformer (fine-tuned),3,"conformal, target adaptive",500,0.0383,0.0511,0.38,0.0715,0.43,0.0023,0.0338,0.0427,0.042,within q
+hlca,Geneformer (fine-tuned),3,"conformal, target cell-level",500,0.0505,0.0494,0.426,0.0989,0.668,0.0022,0.0461,0.0548,0.0541,near q
+hlca,Geneformer (fine-tuned),3,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,Geneformer (fine-tuned),3,"conformal, target clustered",500,0.0383,0.0511,0.38,0.0715,0.43,0.0023,0.0338,0.0427,0.042,within q
+hlca,Geneformer (fine-tuned),3,"diagnostic: random-cell calibration, cell-level",500,0.0365,0.0354,0.318,0.0747,0.628,0.0016,0.0334,0.0396,0.0391,within q
+hlca,Geneformer (fine-tuned),3,"diagnostic: random-cell calibration, clustered",500,0.0264,0.039,0.298,0.0512,0.368,0.0017,0.023,0.0298,0.0293,within q
+hlca,Geneformer (fine-tuned),10,MSP >= 0.90,500,0.1543,0.0019,1.0,0.2801,1.0,0.0001,0.1541,0.1545,0.1544,exceeds
+hlca,Geneformer (fine-tuned),10,"conformal, reference calibration",500,0.0859,0.0016,1.0,0.1636,1.0,0.0001,0.0857,0.086,0.086,exceeds
+hlca,Geneformer (fine-tuned),10,"conformal, target adaptive",500,0.0241,0.0385,0.192,0.0315,0.402,0.0017,0.0207,0.0275,0.0269,within q
+hlca,Geneformer (fine-tuned),10,"conformal, target cell-level",500,0.051,0.0265,0.504,0.106,0.96,0.0012,0.0486,0.0533,0.0529,near q
+hlca,Geneformer (fine-tuned),10,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,Geneformer (fine-tuned),10,"conformal, target clustered",500,0.0241,0.0385,0.192,0.0315,0.402,0.0017,0.0207,0.0275,0.0269,within q
+hlca,PCA-50,1,MSP >= 0.90,500,0.1212,0.0004,1.0,0.2946,1.0,0.0,0.1211,0.1212,0.1212,exceeds
+hlca,PCA-50,1,"conformal, reference calibration",500,0.0748,0.0006,1.0,0.1955,1.0,0.0,0.0747,0.0748,0.0748,exceeds
+hlca,PCA-50,1,"conformal, target adaptive",500,0.0274,0.0659,0.162,0.0676,0.162,0.0029,0.0217,0.0332,0.0323,within q
+hlca,PCA-50,1,"conformal, target cell-level",500,0.0385,0.065,0.306,0.0955,0.306,0.0029,0.0328,0.0442,0.0433,within q
+hlca,PCA-50,1,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,PCA-50,1,"conformal, target clustered",500,0.0274,0.0659,0.162,0.0676,0.162,0.0029,0.0217,0.0332,0.0323,within q
+hlca,PCA-50,3,MSP >= 0.90,500,0.1212,0.0007,1.0,0.2946,1.0,0.0,0.1211,0.1213,0.1213,exceeds
+hlca,PCA-50,3,"conformal, reference calibration",500,0.0748,0.001,1.0,0.1957,1.0,0.0,0.0747,0.0749,0.0749,exceeds
+hlca,PCA-50,3,"conformal, target adaptive",500,0.0386,0.047,0.33,0.0945,0.5,0.0021,0.0345,0.0428,0.0421,within q
+hlca,PCA-50,3,"conformal, target cell-level",500,0.0492,0.0387,0.51,0.1259,0.768,0.0017,0.0459,0.0526,0.0521,near q
+hlca,PCA-50,3,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,PCA-50,3,"conformal, target clustered",500,0.0386,0.047,0.33,0.0945,0.5,0.0021,0.0345,0.0428,0.0421,within q
+hlca,PCA-50,3,"diagnostic: random-cell calibration, cell-level",500,0.0403,0.0307,0.43,0.1054,0.75,0.0014,0.0377,0.043,0.0426,within q
+hlca,PCA-50,3,"diagnostic: random-cell calibration, clustered",500,0.0312,0.0361,0.238,0.0811,0.518,0.0016,0.0281,0.0344,0.0339,within q
+hlca,PCA-50,10,MSP >= 0.90,500,0.1212,0.0013,1.0,0.2947,1.0,0.0001,0.1211,0.1213,0.1213,exceeds
+hlca,PCA-50,10,"conformal, reference calibration",500,0.0752,0.0017,1.0,0.1969,1.0,0.0001,0.0751,0.0754,0.0753,exceeds
+hlca,PCA-50,10,"conformal, target adaptive",500,0.0326,0.0342,0.294,0.0519,0.578,0.0015,0.0296,0.0356,0.0351,within q
+hlca,PCA-50,10,"conformal, target cell-level",500,0.0495,0.025,0.514,0.129,0.928,0.0011,0.0473,0.0517,0.0514,near q
+hlca,PCA-50,10,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,PCA-50,10,"conformal, target clustered",500,0.0326,0.0342,0.294,0.0519,0.578,0.0015,0.0296,0.0356,0.0351,within q
+hlca,TF-Exemplar,1,MSP >= 0.90,500,0.2244,0.0007,1.0,0.5193,1.0,0.0,0.2244,0.2245,0.2245,exceeds
+hlca,TF-Exemplar,1,"conformal, reference calibration",500,0.1337,0.0007,1.0,0.2403,1.0,0.0,0.1336,0.1337,0.1337,exceeds
+hlca,TF-Exemplar,1,"conformal, target adaptive",500,0.0584,0.0938,0.296,0.1295,0.296,0.0042,0.0502,0.0666,0.0653,exceeds
+hlca,TF-Exemplar,1,"conformal, target cell-level",500,0.0788,0.0936,0.454,0.1677,0.454,0.0042,0.0706,0.0871,0.0857,exceeds
+hlca,TF-Exemplar,1,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,TF-Exemplar,1,"conformal, target clustered",500,0.0584,0.0938,0.296,0.1295,0.296,0.0042,0.0502,0.0666,0.0653,exceeds
+hlca,TF-Exemplar,3,MSP >= 0.90,500,0.2243,0.0011,1.0,0.5192,1.0,0.0001,0.2242,0.2244,0.2244,exceeds
+hlca,TF-Exemplar,3,"conformal, reference calibration",500,0.1336,0.0013,1.0,0.2403,1.0,0.0001,0.1335,0.1337,0.1337,exceeds
+hlca,TF-Exemplar,3,"conformal, target adaptive",500,0.0531,0.0668,0.442,0.0982,0.444,0.003,0.0472,0.059,0.058,near q
+hlca,TF-Exemplar,3,"conformal, target cell-level",500,0.0682,0.0617,0.564,0.1255,0.658,0.0028,0.0628,0.0736,0.0728,exceeds
+hlca,TF-Exemplar,3,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,TF-Exemplar,3,"conformal, target clustered",500,0.0531,0.0668,0.442,0.0982,0.444,0.003,0.0472,0.059,0.058,near q
+hlca,TF-Exemplar,3,"diagnostic: random-cell calibration, cell-level",500,0.0323,0.0379,0.352,0.0546,0.468,0.0017,0.029,0.0357,0.0351,within q
+hlca,TF-Exemplar,3,"diagnostic: random-cell calibration, clustered",500,0.0222,0.0366,0.29,0.0393,0.29,0.0016,0.019,0.0254,0.0249,within q
+hlca,TF-Exemplar,10,MSP >= 0.90,500,0.2244,0.0022,1.0,0.5189,1.0,0.0001,0.2243,0.2246,0.2246,exceeds
+hlca,TF-Exemplar,10,"conformal, reference calibration",500,0.1336,0.0024,1.0,0.24,1.0,0.0001,0.1334,0.1339,0.1338,exceeds
+hlca,TF-Exemplar,10,"conformal, target adaptive",500,0.0302,0.0479,0.27,0.0406,0.342,0.0021,0.026,0.0344,0.0338,within q
+hlca,TF-Exemplar,10,"conformal, target cell-level",500,0.0559,0.0407,0.534,0.0932,0.79,0.0018,0.0523,0.0595,0.0589,exceeds
+hlca,TF-Exemplar,10,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,TF-Exemplar,10,"conformal, target clustered",500,0.0302,0.0479,0.27,0.0406,0.342,0.0021,0.026,0.0344,0.0338,within q
+hlca,TF-Sapiens,1,MSP >= 0.90,500,0.2301,0.0006,1.0,0.5487,1.0,0.0,0.23,0.2301,0.2301,exceeds
+hlca,TF-Sapiens,1,"conformal, reference calibration",500,0.1264,0.0007,1.0,0.261,1.0,0.0,0.1263,0.1265,0.1264,exceeds
+hlca,TF-Sapiens,1,"conformal, target adaptive",500,0.0502,0.0885,0.26,0.1149,0.26,0.004,0.0425,0.058,0.0567,near q
+hlca,TF-Sapiens,1,"conformal, target cell-level",500,0.0731,0.0886,0.454,0.1625,0.454,0.004,0.0654,0.0809,0.0796,exceeds
+hlca,TF-Sapiens,1,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,TF-Sapiens,1,"conformal, target clustered",500,0.0502,0.0885,0.26,0.1149,0.26,0.004,0.0425,0.058,0.0567,near q
+hlca,TF-Sapiens,3,MSP >= 0.90,500,0.2301,0.001,1.0,0.5486,1.0,0.0,0.23,0.2302,0.2302,exceeds
+hlca,TF-Sapiens,3,"conformal, reference calibration",500,0.1265,0.0012,1.0,0.261,1.0,0.0001,0.1264,0.1266,0.1266,exceeds
+hlca,TF-Sapiens,3,"conformal, target adaptive",500,0.0461,0.0568,0.438,0.0947,0.47,0.0025,0.0411,0.0511,0.0503,near q
+hlca,TF-Sapiens,3,"conformal, target cell-level",500,0.0623,0.053,0.568,0.1263,0.704,0.0024,0.0577,0.0669,0.0662,exceeds
+hlca,TF-Sapiens,3,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,TF-Sapiens,3,"conformal, target clustered",500,0.0461,0.0568,0.438,0.0947,0.47,0.0025,0.0411,0.0511,0.0503,near q
+hlca,TF-Sapiens,3,"diagnostic: random-cell calibration, cell-level",500,0.0327,0.0351,0.342,0.0647,0.512,0.0016,0.0296,0.0358,0.0353,within q
+hlca,TF-Sapiens,3,"diagnostic: random-cell calibration, clustered",500,0.0234,0.0384,0.282,0.0475,0.304,0.0017,0.02,0.0267,0.0262,within q
+hlca,TF-Sapiens,10,MSP >= 0.90,500,0.2301,0.002,1.0,0.5485,1.0,0.0001,0.2299,0.2303,0.2303,exceeds
+hlca,TF-Sapiens,10,"conformal, reference calibration",500,0.1267,0.0021,1.0,0.2608,1.0,0.0001,0.1265,0.1269,0.1269,exceeds
+hlca,TF-Sapiens,10,"conformal, target adaptive",500,0.028,0.0418,0.294,0.0446,0.354,0.0019,0.0244,0.0317,0.0311,within q
+hlca,TF-Sapiens,10,"conformal, target cell-level",500,0.048,0.039,0.496,0.0957,0.71,0.0017,0.0446,0.0514,0.0509,near q
+hlca,TF-Sapiens,10,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,TF-Sapiens,10,"conformal, target clustered",500,0.028,0.0418,0.294,0.0446,0.354,0.0019,0.0244,0.0317,0.0311,within q
+hlca,scVI,1,MSP >= 0.90,500,0.0564,0.0003,1.0,0.213,1.0,0.0,0.0563,0.0564,0.0564,exceeds
+hlca,scVI,1,"conformal, reference calibration",500,0.0539,0.0004,1.0,0.2035,1.0,0.0,0.0538,0.0539,0.0539,exceeds
+hlca,scVI,1,"conformal, target adaptive",500,0.0316,0.0581,0.258,0.0977,0.258,0.0026,0.0265,0.0367,0.0359,within q
+hlca,scVI,1,"conformal, target cell-level",500,0.0442,0.0546,0.472,0.1437,0.472,0.0024,0.0394,0.0489,0.0482,within q
+hlca,scVI,1,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,scVI,1,"conformal, target clustered",500,0.0316,0.0581,0.258,0.0977,0.258,0.0026,0.0265,0.0367,0.0359,within q
+hlca,scVI,3,MSP >= 0.90,500,0.0564,0.0006,1.0,0.213,1.0,0.0,0.0563,0.0564,0.0564,exceeds
+hlca,scVI,3,"conformal, reference calibration",500,0.0538,0.0006,1.0,0.2037,1.0,0.0,0.0538,0.0539,0.0539,exceeds
+hlca,scVI,3,"conformal, target adaptive",500,0.0428,0.0398,0.434,0.1462,0.666,0.0018,0.0393,0.0463,0.0457,within q
+hlca,scVI,3,"conformal, target cell-level",500,0.0486,0.0315,0.484,0.1759,0.878,0.0014,0.0458,0.0513,0.0509,near q
+hlca,scVI,3,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,scVI,3,"conformal, target clustered",500,0.0428,0.0398,0.434,0.1462,0.666,0.0018,0.0393,0.0463,0.0457,within q
+hlca,scVI,3,"diagnostic: random-cell calibration, cell-level",500,0.0429,0.0278,0.43,0.1597,0.86,0.0012,0.0404,0.0453,0.0449,within q
+hlca,scVI,3,"diagnostic: random-cell calibration, clustered",500,0.0378,0.0359,0.356,0.135,0.682,0.0016,0.0347,0.041,0.0405,within q
+hlca,scVI,10,MSP >= 0.90,500,0.0564,0.0011,1.0,0.2131,1.0,0.0,0.0563,0.0565,0.0565,exceeds
+hlca,scVI,10,"conformal, reference calibration",500,0.0538,0.0011,0.994,0.2037,1.0,0.0,0.0537,0.0539,0.0539,exceeds
+hlca,scVI,10,"conformal, target adaptive",500,0.0301,0.031,0.292,0.0795,0.632,0.0014,0.0274,0.0328,0.0324,within q
+hlca,scVI,10,"conformal, target cell-level",500,0.0529,0.0205,0.546,0.195,0.98,0.0009,0.0511,0.0547,0.0544,exceeds
+hlca,scVI,10,"conformal, target class-specific",500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,no acceptance
+hlca,scVI,10,"conformal, target clustered",500,0.0301,0.031,0.292,0.0795,0.632,0.0014,0.0274,0.0328,0.0324,within q
+kidney,Geneformer (fine-tuned),1,MSP >= 0.90,500,0.0657,0.001,1.0,0.6114,1.0,0.0,0.0656,0.0658,0.0658,exceeds
+kidney,Geneformer (fine-tuned),1,"conformal, reference calibration",500,0.0608,0.0009,1.0,0.593,1.0,0.0,0.0607,0.0609,0.0609,exceeds
+kidney,Geneformer (fine-tuned),1,"conformal, target adaptive",500,0.0587,0.0415,0.51,0.5094,0.97,0.0019,0.0551,0.0623,0.0617,exceeds
+kidney,Geneformer (fine-tuned),1,"conformal, target cell-level",500,0.0582,0.0314,0.544,0.5549,1.0,0.0014,0.0554,0.0609,0.0605,exceeds
+kidney,Geneformer (fine-tuned),1,"conformal, target class-specific",500,0.0237,0.046,0.212,0.0642,0.246,0.0021,0.0197,0.0277,0.0271,within q
+kidney,Geneformer (fine-tuned),1,"conformal, target clustered",500,0.0587,0.0415,0.51,0.5094,0.97,0.0019,0.0551,0.0623,0.0617,exceeds
+kidney,Geneformer (fine-tuned),3,MSP >= 0.90,500,0.0658,0.0018,1.0,0.6115,1.0,0.0001,0.0656,0.0659,0.0659,exceeds
+kidney,Geneformer (fine-tuned),3,"conformal, reference calibration",500,0.0604,0.0015,1.0,0.5912,1.0,0.0001,0.0602,0.0605,0.0605,exceeds
+kidney,Geneformer (fine-tuned),3,"conformal, target adaptive",500,0.0568,0.0279,0.524,0.5161,0.998,0.0012,0.0544,0.0593,0.0589,exceeds
+kidney,Geneformer (fine-tuned),3,"conformal, target cell-level",500,0.0539,0.0195,0.578,0.5463,1.0,0.0009,0.0522,0.0556,0.0553,exceeds
+kidney,Geneformer (fine-tuned),3,"conformal, target class-specific",500,0.0394,0.0278,0.36,0.3201,0.884,0.0012,0.037,0.0419,0.0415,within q
+kidney,Geneformer (fine-tuned),3,"conformal, target clustered",500,0.0568,0.0279,0.524,0.5161,0.998,0.0012,0.0544,0.0593,0.0589,exceeds
+kidney,Geneformer (fine-tuned),3,"diagnostic: random-cell calibration, cell-level",500,0.0494,0.0106,0.502,0.5325,1.0,0.0005,0.0485,0.0504,0.0502,near q
+kidney,Geneformer (fine-tuned),3,"diagnostic: random-cell calibration, clustered",500,0.0452,0.0144,0.386,0.4831,0.998,0.0006,0.0439,0.0465,0.0462,within q
+kidney,Geneformer (fine-tuned),10,MSP >= 0.90,500,0.0655,0.0034,1.0,0.6119,1.0,0.0002,0.0652,0.0658,0.0658,exceeds
+kidney,Geneformer (fine-tuned),10,"conformal, reference calibration",500,0.0597,0.0026,1.0,0.5898,1.0,0.0001,0.0594,0.0599,0.0598,exceeds
+kidney,Geneformer (fine-tuned),10,"conformal, target adaptive",500,0.0493,0.0138,0.412,0.5271,1.0,0.0006,0.0481,0.0505,0.0503,near q
+kidney,Geneformer (fine-tuned),10,"conformal, target cell-level",500,0.0502,0.0118,0.464,0.5369,1.0,0.0005,0.0492,0.0512,0.0511,near q
+kidney,Geneformer (fine-tuned),10,"conformal, target class-specific",500,0.0447,0.0137,0.306,0.5038,1.0,0.0006,0.0435,0.0459,0.0457,within q
+kidney,Geneformer (fine-tuned),10,"conformal, target clustered",500,0.0493,0.0138,0.412,0.5271,1.0,0.0006,0.0481,0.0505,0.0503,near q
+kidney,PCA-50,1,MSP >= 0.90,500,0.0123,0.0002,0.0,0.5042,1.0,0.0,0.0123,0.0124,0.0123,within q
+kidney,PCA-50,1,"conformal, reference calibration",500,0.0462,0.0005,0.0,0.7685,1.0,0.0,0.0461,0.0462,0.0462,within q
+kidney,PCA-50,1,"conformal, target adaptive",500,0.0636,0.0358,0.592,0.7755,1.0,0.0016,0.0605,0.0668,0.0663,exceeds
+kidney,PCA-50,1,"conformal, target cell-level",500,0.0575,0.0287,0.538,0.7851,1.0,0.0013,0.055,0.0601,0.0597,exceeds
+kidney,PCA-50,1,"conformal, target class-specific",500,0.0311,0.0366,0.286,0.18,0.562,0.0016,0.0279,0.0343,0.0338,within q
+kidney,PCA-50,1,"conformal, target clustered",500,0.0636,0.0358,0.592,0.7755,1.0,0.0016,0.0605,0.0668,0.0663,exceeds
+kidney,PCA-50,3,MSP >= 0.90,500,0.0123,0.0004,0.0,0.5045,1.0,0.0,0.0123,0.0124,0.0124,within q
+kidney,PCA-50,3,"conformal, reference calibration",500,0.0462,0.0009,0.0,0.7686,1.0,0.0,0.0461,0.0463,0.0462,within q
+kidney,PCA-50,3,"conformal, target adaptive",500,0.0605,0.0222,0.626,0.7778,1.0,0.001,0.0586,0.0625,0.0622,exceeds
+kidney,PCA-50,3,"conformal, target cell-level",500,0.0531,0.017,0.512,0.7834,1.0,0.0008,0.0516,0.0545,0.0543,exceeds
+kidney,PCA-50,3,"conformal, target class-specific",500,0.0463,0.0186,0.436,0.6115,1.0,0.0008,0.0447,0.0479,0.0477,within q
+kidney,PCA-50,3,"conformal, target clustered",500,0.0605,0.0222,0.626,0.7778,1.0,0.001,0.0586,0.0625,0.0622,exceeds
+kidney,PCA-50,3,"diagnostic: random-cell calibration, cell-level",500,0.0493,0.0085,0.458,0.7767,1.0,0.0004,0.0486,0.0501,0.05,within q
+kidney,PCA-50,3,"diagnostic: random-cell calibration, clustered",500,0.05,0.0117,0.476,0.7675,1.0,0.0005,0.049,0.051,0.0509,near q
+kidney,PCA-50,10,MSP >= 0.90,500,0.0123,0.0009,0.0,0.5047,1.0,0.0,0.0122,0.0124,0.0123,within q
+kidney,PCA-50,10,"conformal, reference calibration",500,0.046,0.0018,0.008,0.7688,1.0,0.0001,0.0458,0.0461,0.0461,within q
+kidney,PCA-50,10,"conformal, target adaptive",500,0.0509,0.0136,0.458,0.771,1.0,0.0006,0.0497,0.0521,0.0519,near q
+kidney,PCA-50,10,"conformal, target cell-level",500,0.0501,0.0095,0.46,0.7804,1.0,0.0004,0.0492,0.0509,0.0508,near q
+kidney,PCA-50,10,"conformal, target class-specific",500,0.046,0.0125,0.314,0.7483,1.0,0.0006,0.0449,0.0471,0.0469,within q
+kidney,PCA-50,10,"conformal, target clustered",500,0.051,0.0136,0.46,0.7711,1.0,0.0006,0.0498,0.0522,0.052,near q
+kidney,TF-Exemplar,1,MSP >= 0.90,500,0.0507,0.0007,0.878,0.7876,1.0,0.0,0.0506,0.0507,0.0507,exceeds
+kidney,TF-Exemplar,1,"conformal, reference calibration",500,0.0862,0.001,1.0,0.9224,1.0,0.0,0.0861,0.0863,0.0863,exceeds
+kidney,TF-Exemplar,1,"conformal, target adaptive",500,0.0595,0.0349,0.568,0.7602,0.988,0.0016,0.0565,0.0626,0.0621,exceeds
+kidney,TF-Exemplar,1,"conformal, target cell-level",500,0.0595,0.0322,0.554,0.7809,1.0,0.0014,0.0567,0.0623,0.0619,exceeds
+kidney,TF-Exemplar,1,"conformal, target class-specific",500,0.019,0.0265,0.144,0.156,0.496,0.0012,0.0166,0.0213,0.0209,within q
+kidney,TF-Exemplar,1,"conformal, target clustered",500,0.0595,0.0349,0.568,0.7602,0.988,0.0016,0.0565,0.0626,0.0621,exceeds
+kidney,TF-Exemplar,3,MSP >= 0.90,500,0.0506,0.0013,0.726,0.788,1.0,0.0001,0.0505,0.0507,0.0507,exceeds
+kidney,TF-Exemplar,3,"conformal, reference calibration",500,0.0861,0.0018,1.0,0.9228,1.0,0.0001,0.0859,0.0863,0.0862,exceeds
+kidney,TF-Exemplar,3,"conformal, target adaptive",500,0.0552,0.0235,0.534,0.7703,1.0,0.001,0.0531,0.0572,0.0569,exceeds
+kidney,TF-Exemplar,3,"conformal, target cell-level",500,0.0525,0.0207,0.526,0.7744,1.0,0.0009,0.0506,0.0543,0.054,exceeds
+kidney,TF-Exemplar,3,"conformal, target class-specific",500,0.0387,0.0157,0.22,0.6023,0.998,0.0007,0.0373,0.0401,0.0399,within q
+kidney,TF-Exemplar,3,"conformal, target clustered",500,0.0552,0.0235,0.534,0.7703,1.0,0.001,0.0531,0.0572,0.0569,exceeds
+kidney,TF-Exemplar,3,"diagnostic: random-cell calibration, cell-level",500,0.0495,0.0085,0.468,0.7788,1.0,0.0004,0.0488,0.0502,0.0501,near q
+kidney,TF-Exemplar,3,"diagnostic: random-cell calibration, clustered",500,0.0459,0.0104,0.314,0.7483,1.0,0.0005,0.045,0.0468,0.0466,within q
+kidney,TF-Exemplar,10,MSP >= 0.90,500,0.0507,0.0027,0.63,0.7874,1.0,0.0001,0.0505,0.051,0.0509,exceeds
+kidney,TF-Exemplar,10,"conformal, reference calibration",500,0.0864,0.0037,1.0,0.9226,1.0,0.0002,0.086,0.0867,0.0866,exceeds
+kidney,TF-Exemplar,10,"conformal, target adaptive",500,0.0518,0.0147,0.532,0.7867,1.0,0.0007,0.0505,0.0531,0.0529,exceeds
+kidney,TF-Exemplar,10,"conformal, target cell-level",500,0.0509,0.0132,0.548,0.7825,1.0,0.0006,0.0498,0.0521,0.0519,near q
+kidney,TF-Exemplar,10,"conformal, target class-specific",500,0.0437,0.0103,0.274,0.7514,1.0,0.0005,0.0428,0.0446,0.0445,within q
+kidney,TF-Exemplar,10,"conformal, target clustered",500,0.0518,0.0147,0.532,0.7867,1.0,0.0007,0.0505,0.0531,0.0529,exceeds
+kidney,TF-Sapiens,1,MSP >= 0.90,500,0.042,0.0006,0.0,0.7922,1.0,0.0,0.0419,0.042,0.042,within q
+kidney,TF-Sapiens,1,"conformal, reference calibration",500,0.0742,0.0008,1.0,0.9181,1.0,0.0,0.0741,0.0742,0.0742,exceeds
+kidney,TF-Sapiens,1,"conformal, target adaptive",500,0.0577,0.0323,0.538,0.8031,0.992,0.0014,0.0549,0.0605,0.0601,exceeds
+kidney,TF-Sapiens,1,"conformal, target cell-level",500,0.0575,0.0322,0.508,0.8231,1.0,0.0014,0.0547,0.0603,0.0599,exceeds
+kidney,TF-Sapiens,1,"conformal, target class-specific",500,0.0202,0.0253,0.116,0.1797,0.542,0.0011,0.018,0.0224,0.0221,within q
+kidney,TF-Sapiens,1,"conformal, target clustered",500,0.0577,0.0323,0.538,0.8031,0.992,0.0014,0.0549,0.0605,0.0601,exceeds
+kidney,TF-Sapiens,3,MSP >= 0.90,500,0.0419,0.001,0.0,0.7924,1.0,0.0,0.0418,0.042,0.042,within q
+kidney,TF-Sapiens,3,"conformal, reference calibration",500,0.074,0.0015,1.0,0.9181,1.0,0.0001,0.0739,0.0742,0.0742,exceeds
+kidney,TF-Sapiens,3,"conformal, target adaptive",500,0.0554,0.0203,0.554,0.8132,1.0,0.0009,0.0536,0.0572,0.0569,exceeds
+kidney,TF-Sapiens,3,"conformal, target cell-level",500,0.052,0.019,0.486,0.8247,1.0,0.0009,0.0503,0.0537,0.0534,exceeds
+kidney,TF-Sapiens,3,"conformal, target class-specific",500,0.0383,0.0137,0.206,0.6393,1.0,0.0006,0.0371,0.0395,0.0393,within q
+kidney,TF-Sapiens,3,"conformal, target clustered",500,0.0554,0.0203,0.554,0.8132,1.0,0.0009,0.0536,0.0572,0.0569,exceeds
+kidney,TF-Sapiens,3,"diagnostic: random-cell calibration, cell-level",500,0.0497,0.0078,0.482,0.8247,1.0,0.0004,0.049,0.0504,0.0503,near q
+kidney,TF-Sapiens,3,"diagnostic: random-cell calibration, clustered",500,0.0478,0.01,0.394,0.7998,1.0,0.0004,0.0469,0.0487,0.0485,within q
+kidney,TF-Sapiens,10,MSP >= 0.90,500,0.0421,0.0019,0.0,0.7922,1.0,0.0001,0.042,0.0423,0.0423,within q
+kidney,TF-Sapiens,10,"conformal, reference calibration",500,0.0742,0.0027,1.0,0.9177,1.0,0.0001,0.074,0.0745,0.0744,exceeds
+kidney,TF-Sapiens,10,"conformal, target adaptive",500,0.0529,0.0122,0.564,0.8262,1.0,0.0005,0.0518,0.054,0.0538,exceeds
+kidney,TF-Sapiens,10,"conformal, target cell-level",500,0.0517,0.0111,0.528,0.8312,1.0,0.0005,0.0507,0.0527,0.0525,exceeds
+kidney,TF-Sapiens,10,"conformal, target class-specific",500,0.0444,0.0092,0.252,0.789,1.0,0.0004,0.0436,0.0452,0.0451,within q
+kidney,TF-Sapiens,10,"conformal, target clustered",500,0.0529,0.0122,0.564,0.8262,1.0,0.0005,0.0518,0.054,0.0538,exceeds
+kidney,scVI,1,MSP >= 0.90,500,0.0173,0.0003,0.0,0.461,1.0,0.0,0.0173,0.0173,0.0173,within q
+kidney,scVI,1,"conformal, reference calibration",500,0.0455,0.0005,0.0,0.6175,1.0,0.0,0.0454,0.0455,0.0455,within q
+kidney,scVI,1,"conformal, target adaptive",500,0.0574,0.0439,0.482,0.6028,0.986,0.002,0.0536,0.0613,0.0606,exceeds
+kidney,scVI,1,"conformal, target cell-level",500,0.0572,0.036,0.494,0.6379,1.0,0.0016,0.054,0.0603,0.0598,exceeds
+kidney,scVI,1,"conformal, target class-specific",500,0.0127,0.0228,0.114,0.0862,0.352,0.001,0.0107,0.0147,0.0143,within q
+kidney,scVI,1,"conformal, target clustered",500,0.0574,0.0439,0.482,0.6028,0.986,0.002,0.0536,0.0613,0.0606,exceeds
+kidney,scVI,3,MSP >= 0.90,500,0.0173,0.0005,0.0,0.4608,1.0,0.0,0.0173,0.0174,0.0174,within q
+kidney,scVI,3,"conformal, reference calibration",500,0.0455,0.0009,0.0,0.6178,1.0,0.0,0.0454,0.0456,0.0455,within q
+kidney,scVI,3,"conformal, target adaptive",500,0.0534,0.0201,0.53,0.6078,1.0,0.0009,0.0516,0.0552,0.0549,exceeds
+kidney,scVI,3,"conformal, target cell-level",500,0.0531,0.0172,0.536,0.6389,1.0,0.0008,0.0516,0.0546,0.0544,exceeds
+kidney,scVI,3,"conformal, target class-specific",500,0.0436,0.0165,0.398,0.4879,1.0,0.0007,0.0421,0.045,0.0448,within q
+kidney,scVI,3,"conformal, target clustered",500,0.0534,0.0201,0.53,0.6078,1.0,0.0009,0.0516,0.0552,0.0549,exceeds
+kidney,scVI,3,"diagnostic: random-cell calibration, cell-level",500,0.0497,0.0094,0.456,0.6324,1.0,0.0004,0.0489,0.0506,0.0504,near q
+kidney,scVI,3,"diagnostic: random-cell calibration, clustered",500,0.045,0.0124,0.332,0.5983,1.0,0.0006,0.0439,0.0461,0.046,within q
+kidney,scVI,10,MSP >= 0.90,500,0.0173,0.001,0.0,0.4615,1.0,0.0,0.0172,0.0174,0.0174,within q
+kidney,scVI,10,"conformal, reference calibration",500,0.0454,0.0017,0.0,0.619,1.0,0.0001,0.0452,0.0455,0.0455,within q
+kidney,scVI,10,"conformal, target adaptive",500,0.0504,0.0116,0.482,0.6244,1.0,0.0005,0.0493,0.0514,0.0512,near q
+kidney,scVI,10,"conformal, target cell-level",500,0.0501,0.0094,0.47,0.6352,1.0,0.0004,0.0493,0.0509,0.0508,near q
+kidney,scVI,10,"conformal, target class-specific",500,0.0487,0.0106,0.438,0.6236,1.0,0.0005,0.0478,0.0496,0.0495,within q
+kidney,scVI,10,"conformal, target clustered",500,0.0504,0.0116,0.482,0.6244,1.0,0.0005,0.0493,0.0514,0.0512,near q
+lupus,Geneformer (fine-tuned),1,MSP >= 0.90,500,0.0302,0.0001,0.0,0.7817,1.0,0.0,0.0302,0.0303,0.0303,within q
+lupus,Geneformer (fine-tuned),1,"conformal, reference calibration",500,0.0479,0.0001,0.0,0.9098,1.0,0.0,0.0479,0.0479,0.0479,within q
+lupus,Geneformer (fine-tuned),1,"conformal, target adaptive",500,0.0482,0.0224,0.492,0.8443,0.99,0.001,0.0462,0.0501,0.0498,within q
+lupus,Geneformer (fine-tuned),1,"conformal, target cell-level",500,0.0499,0.0201,0.49,0.8778,1.0,0.0009,0.0481,0.0517,0.0514,near q
+lupus,Geneformer (fine-tuned),1,"conformal, target class-specific",500,0.0144,0.0188,0.046,0.2106,0.444,0.0008,0.0128,0.0161,0.0158,within q
+lupus,Geneformer (fine-tuned),1,"conformal, target clustered",500,0.0482,0.0224,0.492,0.8443,0.99,0.001,0.0462,0.0501,0.0498,within q
+lupus,Geneformer (fine-tuned),3,MSP >= 0.90,500,0.0303,0.0002,0.0,0.7817,1.0,0.0,0.0302,0.0303,0.0303,within q
+lupus,Geneformer (fine-tuned),3,"conformal, reference calibration",500,0.0479,0.0002,0.0,0.9098,1.0,0.0,0.0479,0.048,0.048,within q
+lupus,Geneformer (fine-tuned),3,"conformal, target adaptive",500,0.0452,0.0116,0.322,0.8439,1.0,0.0005,0.0442,0.0462,0.046,within q
+lupus,Geneformer (fine-tuned),3,"conformal, target cell-level",500,0.0516,0.0134,0.508,0.9093,1.0,0.0006,0.0504,0.0528,0.0526,exceeds
+lupus,Geneformer (fine-tuned),3,"conformal, target class-specific",500,0.0369,0.0097,0.104,0.7302,1.0,0.0004,0.0361,0.0378,0.0376,within q
+lupus,Geneformer (fine-tuned),3,"conformal, target clustered",500,0.0452,0.0116,0.322,0.8439,1.0,0.0005,0.0442,0.0462,0.046,within q
+lupus,Geneformer (fine-tuned),3,"diagnostic: random-cell calibration, cell-level",500,0.0495,0.0091,0.434,0.908,1.0,0.0004,0.0488,0.0503,0.0502,near q
+lupus,Geneformer (fine-tuned),3,"diagnostic: random-cell calibration, clustered",500,0.0432,0.0086,0.196,0.8384,1.0,0.0004,0.0425,0.044,0.0438,within q
+lupus,Geneformer (fine-tuned),10,MSP >= 0.90,500,0.0302,0.0004,0.0,0.7818,1.0,0.0,0.0302,0.0303,0.0303,within q
+lupus,Geneformer (fine-tuned),10,"conformal, reference calibration",500,0.0479,0.0004,0.0,0.9098,1.0,0.0,0.0479,0.0479,0.0479,within q
+lupus,Geneformer (fine-tuned),10,"conformal, target adaptive",500,0.0397,0.0053,0.036,0.8132,1.0,0.0002,0.0392,0.0402,0.0401,within q
+lupus,Geneformer (fine-tuned),10,"conformal, target cell-level",500,0.0497,0.0075,0.458,0.9119,1.0,0.0003,0.0491,0.0504,0.0503,near q
+lupus,Geneformer (fine-tuned),10,"conformal, target class-specific",500,0.0395,0.0052,0.032,0.8115,1.0,0.0002,0.0391,0.04,0.0399,within q
+lupus,Geneformer (fine-tuned),10,"conformal, target clustered",500,0.0421,0.0056,0.084,0.8372,1.0,0.0003,0.0416,0.0426,0.0425,within q
+lupus,PCA-50,1,MSP >= 0.90,500,0.011,0.0001,0.0,0.8695,1.0,0.0,0.011,0.011,0.011,within q
+lupus,PCA-50,1,"conformal, reference calibration",500,0.0445,0.0001,0.0,1.0,1.0,0.0,0.0445,0.0445,0.0445,within q
+lupus,PCA-50,1,"conformal, target adaptive",500,0.0363,0.0104,0.0,0.9752,1.0,0.0005,0.0354,0.0372,0.0371,within q
+lupus,PCA-50,1,"conformal, target cell-level",500,0.0393,0.0087,0.0,0.9852,1.0,0.0004,0.0385,0.04,0.0399,within q
+lupus,PCA-50,1,"conformal, target class-specific",500,0.0185,0.0125,0.018,0.5237,0.88,0.0006,0.0174,0.0196,0.0195,within q
+lupus,PCA-50,1,"conformal, target clustered",500,0.0363,0.0104,0.0,0.9752,1.0,0.0005,0.0354,0.0372,0.0371,within q
+lupus,PCA-50,3,MSP >= 0.90,500,0.011,0.0001,0.0,0.8695,1.0,0.0,0.011,0.0111,0.0111,within q
+lupus,PCA-50,3,"conformal, reference calibration",500,0.0446,0.0002,0.0,1.0,1.0,0.0,0.0445,0.0446,0.0446,within q
+lupus,PCA-50,3,"conformal, target adaptive",500,0.0327,0.0075,0.0,0.9641,1.0,0.0003,0.032,0.0334,0.0333,within q
+lupus,PCA-50,3,"conformal, target cell-level",500,0.0425,0.0041,0.0,0.9954,1.0,0.0002,0.0421,0.0428,0.0428,within q
+lupus,PCA-50,3,"conformal, target class-specific",500,0.0284,0.0067,0.0,0.9011,1.0,0.0003,0.0278,0.029,0.0289,within q
+lupus,PCA-50,3,"conformal, target clustered",500,0.0327,0.0075,0.0,0.9641,1.0,0.0003,0.032,0.0334,0.0333,within q
+lupus,PCA-50,3,"diagnostic: random-cell calibration, cell-level",500,0.0431,0.003,0.0,0.997,1.0,0.0001,0.0429,0.0434,0.0434,within q
+lupus,PCA-50,3,"diagnostic: random-cell calibration, clustered",500,0.0325,0.0068,0.0,0.965,1.0,0.0003,0.0319,0.0331,0.033,within q
+lupus,PCA-50,10,MSP >= 0.90,500,0.011,0.0002,0.0,0.8695,1.0,0.0,0.011,0.011,0.011,within q
+lupus,PCA-50,10,"conformal, reference calibration",500,0.0445,0.0004,0.0,1.0,1.0,0.0,0.0445,0.0445,0.0445,within q
+lupus,PCA-50,10,"conformal, target adaptive",500,0.0301,0.0046,0.0,0.9504,1.0,0.0002,0.0297,0.0305,0.0305,within q
+lupus,PCA-50,10,"conformal, target cell-level",500,0.0437,0.0023,0.0,0.9983,1.0,0.0001,0.0435,0.0439,0.0439,within q
+lupus,PCA-50,10,"conformal, target class-specific",500,0.0301,0.0045,0.0,0.9492,1.0,0.0002,0.0297,0.0304,0.0304,within q
+lupus,PCA-50,10,"conformal, target clustered",500,0.0311,0.0051,0.0,0.9647,1.0,0.0002,0.0307,0.0316,0.0315,within q
+lupus,TF-Exemplar,1,MSP >= 0.90,500,0.0211,0.0001,0.0,0.9156,1.0,0.0,0.0211,0.0211,0.0211,within q
+lupus,TF-Exemplar,1,"conformal, reference calibration",500,0.0464,0.0001,0.0,1.0,1.0,0.0,0.0464,0.0464,0.0464,within q
+lupus,TF-Exemplar,1,"conformal, target adaptive",500,0.0384,0.0099,0.0,0.9735,1.0,0.0004,0.0375,0.0392,0.0391,within q
+lupus,TF-Exemplar,1,"conformal, target cell-level",500,0.0402,0.0084,0.0,0.9824,1.0,0.0004,0.0395,0.041,0.0409,within q
+lupus,TF-Exemplar,1,"conformal, target class-specific",500,0.0184,0.0133,0.018,0.471,0.812,0.0006,0.0173,0.0196,0.0194,within q
+lupus,TF-Exemplar,1,"conformal, target clustered",500,0.0384,0.0099,0.0,0.9735,1.0,0.0004,0.0375,0.0392,0.0391,within q
+lupus,TF-Exemplar,3,MSP >= 0.90,500,0.0211,0.0001,0.0,0.9156,1.0,0.0,0.0211,0.0211,0.0211,within q
+lupus,TF-Exemplar,3,"conformal, reference calibration",500,0.0464,0.0002,0.0,1.0,1.0,0.0,0.0464,0.0464,0.0464,within q
+lupus,TF-Exemplar,3,"conformal, target adaptive",500,0.0343,0.0072,0.0,0.955,1.0,0.0003,0.0337,0.0349,0.0348,within q
+lupus,TF-Exemplar,3,"conformal, target cell-level",500,0.0434,0.0049,0.0,0.9926,1.0,0.0002,0.0429,0.0438,0.0437,within q
+lupus,TF-Exemplar,3,"conformal, target class-specific",500,0.0274,0.0068,0.002,0.8863,1.0,0.0003,0.0268,0.028,0.0279,within q
+lupus,TF-Exemplar,3,"conformal, target clustered",500,0.0343,0.0072,0.0,0.955,1.0,0.0003,0.0337,0.0349,0.0348,within q
+lupus,TF-Exemplar,3,"diagnostic: random-cell calibration, cell-level",500,0.0439,0.0043,0.0,0.994,1.0,0.0002,0.0435,0.0443,0.0442,within q
+lupus,TF-Exemplar,3,"diagnostic: random-cell calibration, clustered",500,0.0343,0.0067,0.0,0.9583,1.0,0.0003,0.0337,0.0348,0.0348,within q
+lupus,TF-Exemplar,10,MSP >= 0.90,500,0.0211,0.0003,0.0,0.9156,1.0,0.0,0.0211,0.0211,0.0211,within q
+lupus,TF-Exemplar,10,"conformal, reference calibration",500,0.0464,0.0004,0.0,1.0,1.0,0.0,0.0464,0.0464,0.0464,within q
+lupus,TF-Exemplar,10,"conformal, target adaptive",500,0.0311,0.0046,0.0,0.9456,1.0,0.0002,0.0307,0.0315,0.0314,within q
+lupus,TF-Exemplar,10,"conformal, target cell-level",500,0.0453,0.0026,0.0,0.9974,1.0,0.0001,0.045,0.0455,0.0455,within q
+lupus,TF-Exemplar,10,"conformal, target class-specific",500,0.0307,0.0044,0.0,0.9435,1.0,0.0002,0.0304,0.0311,0.0311,within q
+lupus,TF-Exemplar,10,"conformal, target clustered",500,0.0334,0.0051,0.0,0.962,1.0,0.0002,0.0329,0.0338,0.0338,within q
+lupus,TF-Sapiens,1,MSP >= 0.90,500,0.0229,0.0001,0.0,0.9287,1.0,0.0,0.0229,0.0229,0.0229,within q
+lupus,TF-Sapiens,1,"conformal, reference calibration",500,0.0463,0.0002,0.0,1.0,1.0,0.0,0.0463,0.0463,0.0463,within q
+lupus,TF-Sapiens,1,"conformal, target adaptive",500,0.0385,0.0102,0.0,0.975,1.0,0.0005,0.0376,0.0394,0.0392,within q
+lupus,TF-Sapiens,1,"conformal, target cell-level",500,0.0405,0.0086,0.0,0.9836,1.0,0.0004,0.0397,0.0412,0.0411,within q
+lupus,TF-Sapiens,1,"conformal, target class-specific",500,0.0182,0.0128,0.0,0.4693,0.826,0.0006,0.0171,0.0193,0.0192,within q
+lupus,TF-Sapiens,1,"conformal, target clustered",500,0.0385,0.0102,0.0,0.975,1.0,0.0005,0.0376,0.0394,0.0392,within q
+lupus,TF-Sapiens,3,MSP >= 0.90,500,0.0229,0.0002,0.0,0.9287,1.0,0.0,0.0229,0.0229,0.0229,within q
+lupus,TF-Sapiens,3,"conformal, reference calibration",500,0.0463,0.0003,0.0,1.0,1.0,0.0,0.0463,0.0463,0.0463,within q
+lupus,TF-Sapiens,3,"conformal, target adaptive",500,0.0343,0.0078,0.0,0.9537,1.0,0.0003,0.0336,0.0349,0.0348,within q
+lupus,TF-Sapiens,3,"conformal, target cell-level",500,0.0434,0.0055,0.0,0.993,1.0,0.0002,0.0429,0.0439,0.0438,within q
+lupus,TF-Sapiens,3,"conformal, target class-specific",500,0.0275,0.0073,0.0,0.8781,1.0,0.0003,0.0269,0.0281,0.028,within q
+lupus,TF-Sapiens,3,"conformal, target clustered",500,0.0343,0.0078,0.0,0.9537,1.0,0.0003,0.0336,0.0349,0.0348,within q
+lupus,TF-Sapiens,3,"diagnostic: random-cell calibration, cell-level",500,0.044,0.004,0.0,0.9948,1.0,0.0002,0.0437,0.0444,0.0443,within q
+lupus,TF-Sapiens,3,"diagnostic: random-cell calibration, clustered",500,0.0341,0.0069,0.0,0.9569,1.0,0.0003,0.0335,0.0348,0.0347,within q
+lupus,TF-Sapiens,10,MSP >= 0.90,500,0.0229,0.0003,0.0,0.9288,1.0,0.0,0.0228,0.0229,0.0229,within q
+lupus,TF-Sapiens,10,"conformal, reference calibration",500,0.0463,0.0005,0.0,1.0,1.0,0.0,0.0462,0.0463,0.0463,within q
+lupus,TF-Sapiens,10,"conformal, target adaptive",500,0.0304,0.0048,0.0,0.9403,1.0,0.0002,0.0299,0.0308,0.0307,within q
+lupus,TF-Sapiens,10,"conformal, target cell-level",500,0.045,0.0029,0.0,0.9971,1.0,0.0001,0.0447,0.0452,0.0452,within q
+lupus,TF-Sapiens,10,"conformal, target class-specific",500,0.0302,0.0047,0.0,0.9389,1.0,0.0002,0.0298,0.0306,0.0306,within q
+lupus,TF-Sapiens,10,"conformal, target clustered",500,0.0323,0.0051,0.0,0.9583,1.0,0.0002,0.0318,0.0327,0.0326,within q
+lupus,scVI,1,MSP >= 0.90,500,0.0158,0.0001,0.0,0.7647,1.0,0.0,0.0158,0.0158,0.0158,within q
+lupus,scVI,1,"conformal, reference calibration",500,0.0471,0.0002,0.0,0.9182,1.0,0.0,0.0471,0.0471,0.0471,within q
+lupus,scVI,1,"conformal, target adaptive",500,0.0477,0.0222,0.458,0.9028,1.0,0.001,0.0458,0.0497,0.0494,within q
+lupus,scVI,1,"conformal, target cell-level",500,0.0517,0.0204,0.524,0.9205,1.0,0.0009,0.0499,0.0535,0.0532,near q
+lupus,scVI,1,"conformal, target class-specific",500,0.0168,0.019,0.048,0.3269,0.68,0.0009,0.0151,0.0184,0.0182,within q
+lupus,scVI,1,"conformal, target clustered",500,0.0477,0.0222,0.458,0.9028,1.0,0.001,0.0458,0.0497,0.0494,within q
+lupus,scVI,3,MSP >= 0.90,500,0.0158,0.0001,0.0,0.7647,1.0,0.0,0.0158,0.0158,0.0158,within q
+lupus,scVI,3,"conformal, reference calibration",500,0.0471,0.0003,0.0,0.9182,1.0,0.0,0.0471,0.0472,0.0472,within q
+lupus,scVI,3,"conformal, target adaptive",500,0.0358,0.0128,0.138,0.8656,1.0,0.0006,0.0347,0.0369,0.0367,within q
+lupus,scVI,3,"conformal, target cell-level",500,0.0519,0.0155,0.526,0.9283,1.0,0.0007,0.0506,0.0533,0.0531,exceeds
+lupus,scVI,3,"conformal, target class-specific",500,0.0301,0.0101,0.048,0.794,1.0,0.0005,0.0292,0.031,0.0308,within q
+lupus,scVI,3,"conformal, target clustered",500,0.0358,0.0128,0.138,0.8656,1.0,0.0006,0.0347,0.0369,0.0367,within q
+lupus,scVI,3,"diagnostic: random-cell calibration, cell-level",500,0.049,0.0089,0.42,0.9228,1.0,0.0004,0.0483,0.0498,0.0497,within q
+lupus,scVI,3,"diagnostic: random-cell calibration, clustered",500,0.0328,0.0077,0.02,0.8594,1.0,0.0003,0.0322,0.0335,0.0334,within q
+lupus,scVI,10,MSP >= 0.90,500,0.0158,0.0003,0.0,0.7648,1.0,0.0,0.0157,0.0158,0.0158,within q
+lupus,scVI,10,"conformal, reference calibration",500,0.0471,0.0006,0.0,0.9182,1.0,0.0,0.0471,0.0472,0.0472,within q
+lupus,scVI,10,"conformal, target adaptive",500,0.0316,0.0054,0.0,0.849,1.0,0.0002,0.0311,0.0321,0.032,within q
+lupus,scVI,10,"conformal, target cell-level",500,0.0506,0.0096,0.504,0.9277,1.0,0.0004,0.0498,0.0514,0.0513,near q
+lupus,scVI,10,"conformal, target class-specific",500,0.0315,0.0054,0.0,0.8479,1.0,0.0002,0.031,0.0319,0.0319,within q
+lupus,scVI,10,"conformal, target clustered",500,0.034,0.0062,0.012,0.8668,1.0,0.0003,0.0335,0.0346,0.0345,within q

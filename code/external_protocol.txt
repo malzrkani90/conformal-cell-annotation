@@ -1,0 +1,13 @@
+External validation protocol (frozen 2026-12-05, before any external data were downloaded or scored)
+
+Cohorts (CZ CELLxGENE Census 2025-01-30; never used in method development or tuning):
+  sead : SEA-AD MTG whole taxonomy (c2876b1b), 47 normal vs 42 dementia donors, single-nucleus, 18 types
+  ra   : rheumatoid arthritis study (d18736c3), 18 normal vs 18 RA donors, 15 types
+Pipeline: identical to the four development atlases (pilot_fm_v3.py; 300 cells per donor; probe trained on 70% of
+healthy donors; five representations), then reanalysis_v3.py with the rule fixed on simulation
+(--per-cluster 100 --tau 0.9 --min-cal 100), 500 draws, k in {1,3,10}, q = 0.05; verdicts as in summarise_v3.py.
+Pre-stated expectations to be checked:
+  H1 class-specific selection: no setting with verdict "exceeds".
+  H2 MSP >= 0.90 and reference calibration: at least one setting exceeds q.
+  H3 pooled (cell-level, clustered): FDR excess, if any, at most about 0.03.
+All outcomes are reported, whichever way they go.
